@@ -17,7 +17,7 @@
     "check:config": "node --env-file-if-exists=.env scripts/check-config.mjs"
   },
   "dependencies": {
-    "grammy": "^1.38.3",
+    "grammy": "^1.48.0",
     "luxon": "^3.7.2",
     "pg": "^8.16.3",
     "zod": "^4.1.12"
